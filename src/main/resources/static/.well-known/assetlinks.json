@@ -1,0 +1,5 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target" : { "namespace": "android_app", "package_name": "bababoi.thechosenone",
+               "sha256_cert_fingerprints": ["51:CD:CF:6A:16:9F:85:FC:9A:64:D6:8F:90:E8:2E:BC:D5:20:15:7C:08:44:09:A6:70:8C:E3:11:3B:94:50:24"] }
+}]

@@ -1,0 +1,29 @@
+{
+
+"name": "DwellUp",
+"short_name": "DwellUp",
+"theme_color": "#000000",
+"background_color": "#000000",
+"display": "standalone",
+"id": "/",
+"scope": "/",
+"start_url": "/",
+"description": "Our awesome PWA app",
+"icons": [
+
+  {
+    "src": "maskable-icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+    
+  },
+  {
+    "src": "logo-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+    
+  }
+
+]
+
+}
